@@ -1,1 +1,1 @@
-"Dodat je tekst u fajlu novi fajl na grani master master" 
+"Tekst na grani nova-grana i master"
